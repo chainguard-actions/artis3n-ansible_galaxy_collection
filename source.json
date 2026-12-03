@@ -4,8 +4,13 @@
   "version": "v2.11.0",
   "commit_sha": "f6110aef877db4caaa7e9a192975fb006dea61fe",
   "url": "https://github.com/artis3n/ansible_galaxy_collection",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/artis3n/ansible_galaxy_collection/v2.11.0/sha256-ba8a94a480364bdadebb2b832828913d04e49c3d66065aa9434b8ce99100a108.tar.gz",
+    "sha256": "ba8a94a480364bdadebb2b832828913d04e49c3d66065aa9434b8ce99100a108",
+    "size_bytes": 3122
+  }
 }
