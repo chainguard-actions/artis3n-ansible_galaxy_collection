@@ -1,6 +1,16 @@
 {
   "owner": "artis3n",
   "repo": "ansible_galaxy_collection",
-  "version": "",
-  "url": "https://github.com/artis3n/ansible_galaxy_collection"
+  "version": "v3.1.0",
+  "commit_sha": "a6d7fa0a05d76ac6d4be8b4dbc8061f24296d186",
+  "url": "https://github.com/artis3n/ansible_galaxy_collection",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/artis3n/ansible_galaxy_collection/v3.1.0/sha256-83d45f0e02a3a2181eb3a7460e95105c236d02d8fc6791088313bcdd424c1b22.tar.gz",
+    "sha256": "83d45f0e02a3a2181eb3a7460e95105c236d02d8fc6791088313bcdd424c1b22",
+    "size_bytes": 3021
+  }
 }
